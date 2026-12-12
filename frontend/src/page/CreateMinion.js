@@ -42,7 +42,7 @@ function CreateMinion() {
     };
 
     return (
-        <div className="select-amount-screen" style={{ backgroundImage: "url('/images/index.PNG')" }}>
+        <div className="select-amount-screen" style={{ backgroundImage: "url('/images/index.jpg')" }}>
             <div className="overlay-box">
                 <h1 className="select-title">Create Minion</h1>
                 <p style={{ fontFamily: 'Henny Penny', color: '#4a3728' }}>

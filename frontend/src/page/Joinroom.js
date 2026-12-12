@@ -26,7 +26,7 @@ function Joinroom() {
     };
 
     return (
-        <div className="join-screen" style={{ backgroundImage: "url('/images/lobby.png')" }}>
+        <div className="join-screen" style={{ backgroundImage: "url('/images/lobby.jpg')" }}>
             <div className="header-container">
                 <img src="/images/joinroomm.png" alt="Join Room" className="top-banner" />
             </div>

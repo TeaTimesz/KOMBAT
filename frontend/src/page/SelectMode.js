@@ -22,7 +22,7 @@ function SelectMode() {
     };
 
     return (
-        <div className="selection-screen" style={{ backgroundImage: "url('/images/index.PNG')" }}>
+        <div className="selection-screen" style={{ backgroundImage: "url('/images/index.jpg')" }}>
             <div className="selection-box">
                 <h1 className="select-title" style={titleStyle}>Select Mode</h1>
                 

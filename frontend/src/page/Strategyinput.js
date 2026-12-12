@@ -353,7 +353,7 @@ function Strategyinput() {
     };
 
     return (
-        <div className="strategy-screen" style={{ backgroundImage: "url('/images/lobby.png')" }}>
+        <div className="strategy-screen" style={{ backgroundImage: "url('/images/lobby.jpg')" }}>
             <button className="back-btn-global" onClick={handleBack}>
                 <img src="/images/back.png" alt="Back" />
             </button>

@@ -9,9 +9,9 @@ function EndGame() {
     const mode   = location.state?.mode   ?? 'DUEL';
 
     const bgImage =
-        winner === 1 ? '/images/player1win.png' :
-        winner === 2 ? '/images/player2win.png' :
-        '/images/draw.png';
+        winner === 1 ? '/images/player1win.jpg' :
+        winner === 2 ? '/images/player2win.jpg' :
+        '/images/draw.jpg';
 
     return (
         <div

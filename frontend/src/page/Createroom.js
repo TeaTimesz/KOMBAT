@@ -16,14 +16,14 @@ function Createroom() {
     };
 
     return (
-        <div className="menu-screen" style={{ backgroundImage: "url('/images/lobby.png')" }}>
+        <div className="menu-screen" style={{ backgroundImage: "url('/images/lobby.jpg')" }}>
             <div className="game-logo">
                 <img src="/images/kombat2.png" alt="KOMBAT" style={{ width: '700px' }} />
             </div>
 
             <div className="button-group">
                 <button className="kombat-btn" onClick={handleCreateRoom}>
-                    <img src="/images/create-room.png" alt="Create Room" />
+                    <img src="/images/Create-room.png" alt="Create Room" />
                 </button>
 
                 <button className="kombat-btn" onClick={handleJoinRoom}>

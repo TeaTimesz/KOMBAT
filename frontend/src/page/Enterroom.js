@@ -12,7 +12,7 @@ function JoinRoom() {
     };
 
     return (
-        <div className="join-screen" style={{ backgroundImage: "url('/images/lobby.png')" }}>
+        <div className="join-screen" style={{ backgroundImage: "url('/images/lobby.jpg')" }}>
             
             <div className="main-panel" style={{ backgroundImage: "url('/images/enterroomcode.png')" }}>
                 

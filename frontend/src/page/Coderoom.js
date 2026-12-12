@@ -35,7 +35,7 @@ function Coderoom() {
     };
 
     return (
-        <div className="create-screen" style={{ backgroundImage: "url('/images/lobby.png')" }}>
+        <div className="create-screen" style={{ backgroundImage: "url('/images/lobby.jpg')" }}>
             <div className="white-glass-panel">
                 <div className="header-container">
                     <img src="/images/createroom.png" alt="Create Room" className="top-banner" />

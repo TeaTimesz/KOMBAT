@@ -152,7 +152,7 @@ function Statusroom() {
 
     // ── Render ────────────────────────────────────────────────────────────────
     return (
-        <div className="status-screen" style={{ backgroundImage: "url('/images/lobby.png')" }}>
+        <div className="status-screen" style={{ backgroundImage: "url('/images/lobby.jpg')" }}>
             {error && (
                 <div style={{ position: 'absolute', top: 16, left: '50%', transform: 'translateX(-50%)',
                               background: 'rgba(180,0,0,0.85)', color: '#fff', padding: '10px 24px',

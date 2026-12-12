@@ -6,7 +6,7 @@ function HowtoSolitaire() {
     const navigate = useNavigate();
 
     return (
-        <div className="solitaire-screen" style={{ backgroundImage: "url('/images/index.PNG')" }}>
+        <div className="solitaire-screen" style={{ backgroundImage: "url('/images/index.jpg')" }}>
             
             <div className="header-box">
                 <img 
@@ -26,7 +26,7 @@ function HowtoSolitaire() {
 
             <div className="navigation-footer">
                 <button className="img-btn-footer" onClick={() => navigate('/select-mode')}>
-                    <img src="/images/Back.png" alt="Back" />
+                    <img src="/images/back.png" alt="Back" />
                 </button>
                 <button className="img-btn-footer btn-confirm" onClick={() => navigate('/select-amount', { state: { mode: 'SOLITAIRE' } })}>
                     <img src="/images/confirm.png" alt="Confirm" />

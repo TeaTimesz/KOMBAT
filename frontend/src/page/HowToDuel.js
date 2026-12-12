@@ -6,7 +6,7 @@ function HowToDuel() {
     const navigate = useNavigate();
 
     return (
-        <div className="how-to-screen" style={{ backgroundImage: "url('/images/index.PNG')" }}>
+        <div className="how-to-screen" style={{ backgroundImage: "url('/images/index.jpg')" }}>
             
             {/* ส่วนหัวข้อด้านบน (รูป How to Play:) */}
             <div className="header-box">
@@ -29,7 +29,7 @@ function HowToDuel() {
             {/* ปุ่ม Back และ Confirm ด้านล่าง */}
             <div className="navigation-footer">
                 <button className="img-btn-footer" onClick={() => navigate('/select-mode')}>
-                    <img src="/images/Back.png" alt="Back" />
+                    <img src="/images/back.png" alt="Back" />
                 </button>
                 <button className="img-btn-footer btn-confirm" onClick={() => navigate('/create-room')}>
                     <img src="/images/confirm.png" alt="Confirm" />
