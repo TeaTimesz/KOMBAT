@@ -1,5 +1,6 @@
 import SockJS from "sockjs-client";
 import { Client } from "@stomp/stompjs";
+import { WS_URL } from "./config";
 
 /**
  * Connect to the game WebSocket and subscribe to state updates.
@@ -9,7 +10,7 @@ import { Client } from "@stomp/stompjs";
  */
 export function connectGame(gameId, onState) {
   const client = new Client({
-    webSocketFactory: () => new SockJS("http://localhost:8080/ws"),
+    webSocketFactory: () => new SockJS(WS_URL),
     onConnect: () => {
       client.subscribe(`/topic/game/${gameId}/state`, (msg) => {
         onState(JSON.parse(msg.body));

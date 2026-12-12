@@ -1,4 +1,4 @@
-const BASE = "http://localhost:8080/api";
+import { API_BASE as BASE } from "./config";
 
 const JSON_HEADERS = { "Content-Type": "application/json" };
 

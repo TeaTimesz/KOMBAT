@@ -1,7 +1,6 @@
 import { Client } from '@stomp/stompjs';
 import SockJS from 'sockjs-client';
-
-const WS_URL = 'http://localhost:8080/ws';
+import { WS_URL } from './config';
 
 let client = null;
 let connectPromise = null;
